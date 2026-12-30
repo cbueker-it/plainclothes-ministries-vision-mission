@@ -1,23 +1,23 @@
-# plainclothes-ministries-vision-mission
+
+**Plainclothes Ministries — Vision & Mission**
+
 The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
 
-# Plainclothes Ministries — Vision & Mission
+Ordinary people serving an extraordinary God.
 
-**Ordinary people serving an extraordinary God.**
-
-**Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.**
+Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.
 
 Sharing the Gospel. Planting seeds. Serving the vulnerable.
 
-*Glorifying God. Right in your backyard.*
+Glorifying God. Right in your backyard.
 
 ---
 
 **Introduction**
 
-We are Christopher and Ashley Bueker, followers of Jesus Christ living in Milford, Ohio. We share a calling to local missionary work and Christian evangelism throughout our community and greater Clermont County.
+We are Christopher and Ashley Bueker, 2 children of God and followers of Jesus Christ living in Milford, Ohio. We share a calling to local missionary work and Christian evangelism throughout our community and greater Clermont County.
 
-Although we refer to Plainclothes Ministries as our ministry, we recognize that it ultimately belongs to Jesus Christ. We are servants participating in His work. We depend upon the Holy Spirit to guide and empower our efforts. Our responsibility is to serve faithfully, communicate biblical truth and plant seeds. God provides the increase.
+Although we refer to Plainclothes Ministries as our ministry, we recognize that it ultimately belongs to Jesus Christ. We are servants (doulē) participating in His work. We depend upon the Holy Spirit to guide and empower our efforts. Our responsibility is to serve faithfully, communicate biblical truth and plant seeds. God provides the increase.
 
 **Our Mission**
 
@@ -29,17 +29,17 @@ Our vision is to establish a sustainable, dedicated evangelism ministry that rea
 
 **Core Biblical Foundations**
 
-- **Acts 4:13** — The religious leaders were astonished by the boldness of Peter and John. Although they were ordinary men without formal religious training, it was evident that they had spent time with Jesus.
+- Acts 4:13 — The religious leaders were astonished by the boldness of Peter and John. Although they were ordinary men without formal religious training, it was evident that they had spent time with Jesus.
 
-- **Matthew 28:18–20** — Jesus possesses all authority in heaven and on earth. He commissions His followers to make disciples, baptize them and teach them to obey His commandments.
+- Matthew 28:18–20 — Jesus possesses all authority in heaven and on earth. He commissions His followers to make disciples, baptize them and teach them to obey His commandments.
 
-- **Acts 1:8** — The Holy Spirit empowers believers to become witnesses for Jesus Christ.
+- Acts 1:8 — The Holy Spirit empowers believers to become witnesses for Jesus Christ.
 
-- **Isaiah 58:10** — Give of yourself to the hungry and meet the needs of those who are suffering.
+- Isaiah 58:10 — Give of yourself to the hungry and meet the needs of those who are suffering.
 
-- **1 Corinthians 3:6–7** — We plant and water, but God provides the spiritual increase. Ultimately, it is God who causes growth.
+- 1 Corinthians 3:6–7 — We plant and water, but God provides the spiritual increase. Ultimately, it is God who causes growth.
 
-*Scripture passages throughout this repository are contemporary paraphrases.*
+Scripture passages throughout this repository are contemporary paraphrases.
 
 ---
 
@@ -76,9 +76,9 @@ The name Plainclothes Ministries reflects our approach to evangelism. We are ord
 
 **2. Christopher's Background and Testimony**
 
-I worked as a professional counselor for nine years and have personally experienced struggles involving mental health, chemical dependency and other destructive behaviors. Before coming to Christ, I explored New Age spirituality and various secular approaches to personal healing.
+I worked as a professional counselor for nine years and in my early 20s, have personally experienced struggles involving mental health, chemical dependency and other destructive behaviors. Before coming to Christ, I was deep into the New Age, the occult, and various secular approaches to personal healing.
 
-In 2022, while working at a drug treatment center that offered a Bible class, three men experiencing homelessness and addiction witnessed to me. Despite their circumstances, they had remarkable gratitude and enthusiasm for Jesus Christ. They challenged my involvement in New Age spirituality and encouraged me to investigate the Bible. I began watching biblical teaching videos, came to recognize Jesus Christ as the Son of God and was baptized several weeks later.
+In 2022, while working at a drug treatment center that offered a Bible class, three men experiencing homelessness and addiction witnessed to me. Despite their circumstances, they had remarkable gratitude and enthusiasm for Jesus Christ. They challenged my involvement in New Age spirituality and encouraged me to investigate the Bible. I began watching biblical teaching videos, came to know that Jesus Christ is the Son of God and was baptized about 6 weeks later.
 
 My relationship with Jesus Christ fundamentally changed my understanding of healing, hope and personal transformation. I subsequently transitioned from professional counseling into information technology. I believe God is now repurposing my counseling experience, communication abilities and technical skills for His Kingdom-building purposes.
 
@@ -91,7 +91,7 @@ My relationship with Jesus Christ fundamentally changed my understanding of heal
 
 **3. Ashley's Background and Calling**
 
-Ashley works professionally as a teacher's aide, supporting and encouraging children. She brings compassion, patience, spiritual discernment and a strong commitment to prayer to Plainclothes Ministries.
+Ashley, my wife works professionally as a teacher's aide, supporting and encouraging children. She brings compassion, patience, spiritual discernment and a strong commitment to prayer to Plainclothes Ministries.
 
 Ashley is a prayer warrior and an integral participant in our outreach. She is attentive to opportunities to minister and often initiates prayer during our interactions with people. Her presence brings balance to our shared efforts. We complement one another and contribute our respective gifts, experiences and abilities to the work the Lord has entrusted to us.
 
@@ -123,7 +123,7 @@ Plainclothes Ministries is focused on five primary objectives:
 
 1. Share the Gospel through local, in-person evangelism.
 2. Pray with people, offer encouragement, build meaningful relationships and create opportunities for ongoing discipleship.
-3. Freely provide bottled water and quality beef sticks as expressions of practical compassion.
+3. Freely provide bottled water and quality beef sticks to those we pray for.
 4. Distribute Bibles, Christian literature and Scripture-inspired artwork.
 5. Create biblically grounded videos, Christian literature, educational materials and interactive evangelism resources.
 
@@ -138,9 +138,9 @@ We seek to communicate God's love, the importance of repentance, the reality of 
 
 **6. Our Local Mission Field**
 
-International missionary work is valuable, but meaningful missionary work can also take place within our own communities. Due to family and medical considerations, international missionary work is not a practical option for us. We believe our mission field is right here in Southwest Ohio.
+International missionary work is valuable, but meaningful missionary work can also take place within our own communities. Due to family and medical considerations, international missionary work is not a practical option for us. My wife and I are called to do this Kingdom-building work right here in Southwest Ohio.
 
-Our geographical emphasis includes Milford, Miami Township, Goshen, Batavia and greater Clermont County. There are people just miles from our home who are experiencing hardship, isolation, spiritual uncertainty and a need for biblical truth.
+Our geographical emphasis includes Milford, Miami Township, Goshen, Batavia and greater Clermont County. There are people just miles from our home who are experiencing hardship, isolation, spiritual uncertainty and a desperate need for biblical truth.
 
 We encourage fellow believers to consider the importance of supporting local missionary work alongside international missions. There are opportunities to share the Gospel, demonstrate compassion and participate in Kingdom-building work right in our own backyard.
 
