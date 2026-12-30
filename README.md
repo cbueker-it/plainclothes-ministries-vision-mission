@@ -289,39 +289,39 @@ We welcome opportunities for Christian fellowship, pastoral guidance, community 
 For those interested in learning more about our biblical understanding, evangelism practices, educational resources and ministry development, we provide the following resources.
 
 **Foundations of Biblical Theology**
-Documentation of my biblical understanding and theological foundations.
-https://github.com/cbueker-it/foundations-of-biblical-theology/
+- Documentation of my biblical understanding and theological foundations.
+- https://github.com/cbueker-it/foundations-of-biblical-theology/
 
 **Plainclothes Ministries — Outreach Methodology**
-Documentation of our evangelism methodologies, outreach principles, financial accountability and responsible stewardship.
-https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology/
+- Documentation of our evangelism methodologies, outreach principles, financial accountability and responsible stewardship.
+- https://github.com/cbueker-it/plainclothes-ministries-outreach-methodology/
 
 **GiveSendGo — Plainclothes Ministries**
-Our primary platform for ministry updates, financial reporting, prayer support and opportunities to contribute financially.
-https://www.givesendgo.com/plainclothes-ministries
-Financial contributions are appreciated and are not tax-deductible.
+- Our primary platform for ministry updates, financial reporting, prayer support and opportunities to contribute financially.
+- https://www.givesendgo.com/plainclothes-ministries
+- Financial contributions are appreciated and are not tax-deductible.
 
 **YouTube — Living for Christ with CB**
-Biblical teaching, Christian educational resources and digital evangelism.
-https://www.youtube.com/@livingforchristwithcb
+- Biblical teaching, Christian educational resources and digital evangelism.
+- https://www.youtube.com/@livingforchristwithcb
 
 **Instagram — Redeemed Visual Arts**
-Christian visual art, Christian glitch art and redemptive visual art.
-https://www.instagram.com/redeemed.visual.arts/
+- Christian visual art, Christian glitch art and redemptive visual art.
+- https://www.instagram.com/redeemed.visual.arts/
 
 **X — ChristTechGuy**
-Christian perspectives, biblical discussions and personal connections.
-https://www.x.com/christtechguy
+- Christian perspectives, biblical discussions and personal connections.
+- https://www.x.com/christtechguy
 
 **LinkedIn — Christopher Bueker**
-Professional background and experience.
-https://www.linkedin.com/in/christopherbueker
+- Professional background and experience.
+- https://www.linkedin.com/in/christopherbueker
 
 **Ministry Contact**
-For ministry inquiries, speaking opportunities or potential collaboration, please contact us through a direct message on X or Instagram. You may also use the contact form on my professional website.
-https://www.sunpathit.com/contact/
-
-For those who prefer to communicate by phone regarding ministry or Kingdom-building purposes, my cell phone number can be revealed using the designated button at the bottom of my professional website.
+- For ministry inquiries, speaking opportunities or potential collaboration, please contact us through a direct message on X or Instagram.
+- You may also use the contact form on my professional website.
+- https://www.sunpathit.com/contact/
+- For those who prefer to communicate by phone regarding ministry or Kingdom-building purposes, my cell phone number can be revealed using the designated button at the bottom of my professional website.
 
 ---
 
