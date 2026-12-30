@@ -321,7 +321,7 @@ For those interested in learning more about our biblical understanding, evangeli
 - For ministry inquiries, speaking opportunities or potential collaboration, please contact us through a direct message on X or Instagram.
 - You may also use the contact form on my professional website.
 - https://www.sunpathit.com/contact/
-- For those who prefer to communicate by phone regarding ministry or Kingdom-building purposes, my cell phone number can be revealed using the designated button at the bottom of my professional website.
+- For those who prefer to communicate by phone regarding ministry or Kingdom-building purposes, my cell phone number can be revealed using the designated button at the bottom of SunPathIT.com.
 
 ---
 
