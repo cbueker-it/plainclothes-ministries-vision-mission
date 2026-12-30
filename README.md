@@ -1,5 +1,5 @@
 
-**Plainclothes Ministries — Vision & Mission**
+**Plainclothes Ministries: Vision & Mission**
 
 The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
 
