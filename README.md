@@ -8,10 +8,6 @@
 </p>
 
 <p align="center">
-  The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
-</p>
-
-<p align="center">
   <strong>Ordinary people serving an extraordinary God.</strong>
 </p>
 
