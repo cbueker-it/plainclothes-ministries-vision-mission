@@ -177,7 +177,7 @@ Financial support does not determine whether we evangelize. It helps determine h
 
 Practical compassion is an important component of our evangelism efforts. When conducting informal outreach, we carry bottled water, quality beef sticks and physical Bibles in a backpack. During organized ministry sessions, we may provide these resources in larger quantities.
 
-We approach people through genuine conversation rather than using food or other resources as incentives for religious participation. During our interactions, we offer practical assistance when appropriate. These gifts communicate kindness, peaceful intentions and genuine concern for others.
+We approach people through genuine conversation rather than using food or other resources as incentives for engaging with my wife and I. During our interactions, we offer practical assistance (a bottle of water and one quality beef stick) when appropriate. These gifts communicate kindness, peaceful intentions and genuine concern for others.
 
 We encourage people to access Scripture through digital Bible applications and make physical Bibles available to those interested in reading God's Word.
 
@@ -198,7 +198,6 @@ I believe God is repurposing the professional knowledge, experiences and abiliti
 My counseling experience helps me listen attentively, understand different perspectives, address objections and communicate with compassion. My technical experience allows me to develop digital resources and establish efficient infrastructure that supports our ministry.
 
 Our digital evangelism efforts include:
-
 - Biblical teaching videos.
 - Christian literature and educational infographics.
 - Scripture-inspired visual artwork.
@@ -224,7 +223,6 @@ We welcome opportunities to establish relationships with pastors, churches, Chri
 Our approach to Kingdom-building emphasizes collaboration rather than organizational competition. We recognize that believers have different gifts and responsibilities, but that we serve the same Lord.
 
 We are interested in:
-
 - Opportunities to minister alongside established organizations.
 - Pastoral guidance and spiritual accountability.
 - Opportunities to speak with church congregations.
