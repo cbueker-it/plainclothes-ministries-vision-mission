@@ -88,7 +88,7 @@ The name Plainclothes Ministries reflects our approach to evangelism. We are ord
 
 **2. Christopher's Background and Testimony**
 
-I worked as a professional counselor for nine years and in my early 20s, have personally experienced struggles involving mental health, chemical dependency and other destructive behaviors. Before coming to Christ, I was deep into the New Age, the occult, and various secular approaches to personal healing.
+I worked as a professional counselor for nine years until 2025, have personally experienced struggles involving mental health, chemical dependency and other destructive behaviors. Before coming to Christ, I was deep into the New Age, the occult, and various secular approaches to personal healing.
 
 In 2022, while working at a drug treatment center that offered a Bible class, three men experiencing homelessness and addiction witnessed to me. Despite their circumstances, they had remarkable gratitude and enthusiasm for Jesus Christ. They challenged my involvement in New Age spirituality and encouraged me to investigate the Bible. I began watching biblical teaching videos, came to know that Jesus Christ is the Son of God and was baptized about 6 weeks later.
 
