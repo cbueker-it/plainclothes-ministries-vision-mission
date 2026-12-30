@@ -21,11 +21,13 @@ Although we refer to Plainclothes Ministries as our ministry, we recognize that 
 
 **Our Mission**
 
-Our mission is to share the Gospel of Jesus Christ, communicate biblical truth, demonstrate practical compassion and encourage repentance, faith and ongoing discipleship within our local community.
+God has commissioned us to share the Gospel of Jesus Christ, minister to the lost, weak and vulnerable, and demonstrate practical compassion. Our mission is to plant seeds of biblical truth, encourage repentance and faith in Jesus Christ, and create opportunities for ongoing discipleship. We seek to advance the Kingdom of God and glorify Jesus Christ through everything we do.
 
 **Our Vision**
 
-Our vision is to establish a sustainable, dedicated evangelism ministry that reaches people beyond the walls of the church. We seek to build meaningful relationships, serve vulnerable individuals and encourage people to become active participants in the Kingdom of God.
+God has placed on our hearts a vision to establish a sustainable, dedicated evangelism ministry that reaches the lost, weak and vulnerable beyond the walls of the church. We pray to see people saved through Jesus Christ, lives transformed, relationships with God strengthened and more believers actively participating in Kingdom-building work.
+
+We plant the seeds, but God does the saving. Our vision is ultimately about the salvation of souls and the glorification of Jesus Christ.
 
 **Core Biblical Foundations**
 
@@ -64,9 +66,9 @@ Scripture passages throughout this repository are contemporary paraphrases.
 
 **1. The Origin of Plainclothes Ministries**
 
-Plainclothes Ministries emerged organically through evangelism in our everyday lives. During the summer and fall of 2026, I felt increasingly called to approach people in local parks, listen to them, pray with them and share the Gospel. My regular walking routine provided opportunities to encounter some of the same individuals repeatedly and develop meaningful relationships.
+Plainclothes Ministries emerged organically through evangelism in our everyday lives. During the summer and fall of 2026, God called me to begin informally evangelizing in my everyday life. As part of my regular walking routine, I would approach people in Milford's parks and public spaces, introduce myself as a local resident and initiate conversation. I would explain that I talk to people about the love of Jesus Christ and look for opportunities to share the Gospel and pray with them. My regular walking routes provided opportunities to encounter the same individuals on multiple occasions, build meaningful relationships and reinforce biblical truth through consistent interactions.
 
-The name Plainclothes Ministries reflects our approach to evangelism. We are ordinary followers of Jesus Christ who seek to minister beyond the walls of the church. We do not depend upon religious titles, distinctive clothing or formal credentials to share the Gospel. We seek to be approachable, present and available to minister wherever opportunities arise.
+The name Plainclothes Ministries reflects our approach to evangelism. We are ordinary followers of Jesus Christ who seek to take the Gospel beyond the walls of the church and into everyday environments. We seek to be approachable, present and available to minister wherever God provides opportunities.
 
 **Acts 4:13** serves as our signature Scripture. It reminds us that God can accomplish extraordinary things through ordinary people who follow Jesus Christ.
 
@@ -80,7 +82,11 @@ I worked as a professional counselor for nine years and in my early 20s, have pe
 
 In 2022, while working at a drug treatment center that offered a Bible class, three men experiencing homelessness and addiction witnessed to me. Despite their circumstances, they had remarkable gratitude and enthusiasm for Jesus Christ. They challenged my involvement in New Age spirituality and encouraged me to investigate the Bible. I began watching biblical teaching videos, came to know that Jesus Christ is the Son of God and was baptized about 6 weeks later.
 
-My relationship with Jesus Christ fundamentally changed my understanding of healing, hope and personal transformation. I subsequently transitioned from professional counseling into information technology. I believe God is now repurposing my counseling experience, communication abilities and technical skills for His Kingdom-building purposes.
+After being saved, my understanding of healing, hope and personal transformation fundamentally changed. I came to recognize Jehovah Rapha, the Lord our Healer, as my ultimate source of healing, counsel and guidance. I recognized that placing my spiritual trust in substitutes for God was a form of idolatry.
+
+I believe God equipped me with technical abilities and directed my professional transition into information technology. After months of dedicated study, I passed my CompTIA Network+ certification exam on my first attempt. I experienced God's presence throughout the examination, allowing me to remain relatively calm and confident.
+
+I believe God is now repurposing my professional counseling experience, leadership abilities, communication skills and technical proficiency to advance His Kingdom and glorify Jesus Christ.
 
 - **2 Corinthians 5:17** — Anyone who belongs to Christ becomes a new creation. The old life has passed away, and a new life has begun.
 - **2 Corinthians 1:3–4** — God comforts us through our hardships so that we can comfort others experiencing hardship.
