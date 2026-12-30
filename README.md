@@ -1,17 +1,31 @@
 
-**Plainclothes Ministries: Vision & Mission**
+<p align="center">
+  <strong>Plainclothes Ministries: Vision & Mission</strong>
+</p>
 
-<img src="./images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="250">
+<p align="center">
+  <img src="./images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="350">
+</p>
 
-The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
+<p align="center">
+  The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
+</p>
 
-Ordinary people serving an extraordinary God.
+<p align="center">
+  <strong>Ordinary people serving an extraordinary God.</strong>
+</p>
 
-Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.
+<p align="center">
+  Commissioned by Jesus Christ. Empowered by the Holy Spirit. Grounded in Scripture.
+</p>
 
-Sharing the Gospel. Planting seeds. Serving the vulnerable.
+<p align="center">
+  Sharing the Gospel. Planting seeds. Serving the vulnerable.
+</p>
 
-Glorifying God. Right in your backyard.
+<p align="center">
+  <em>Glorifying God. Right in your backyard.</em>
+</p>
 
 ---
 
