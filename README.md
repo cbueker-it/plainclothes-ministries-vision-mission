@@ -2,11 +2,9 @@
 <p align="center">
   <strong>Plainclothes Ministries: Vision & Mission</strong>
 </p>
-
 <p align="center">
   <img src="./images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="350">
 </p>
-
 <p align="center">
   <strong>Ordinary people serving an extraordinary God.</strong>
 </p>
