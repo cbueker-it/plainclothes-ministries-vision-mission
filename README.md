@@ -17,7 +17,7 @@ Glorifying God. Right in your backyard.
 
 We are Christopher and Ashley Bueker, 2 children of God and followers of Jesus Christ living in Milford, Ohio. We share a calling to local missionary work and Christian evangelism throughout our community and greater Clermont County.
 
-Although we refer to Plainclothes Ministries as our ministry, we recognize that it ultimately belongs to Jesus Christ. We are servants (doulē) participating in His work. We depend upon the Holy Spirit to guide and empower our efforts. Our responsibility is to serve faithfully, communicate biblical truth and plant seeds. God provides the increase.
+Although we refer to Plainclothes Ministries as our ministry, we recognize that it ultimately belongs to Jesus Christ; it is His ministry through us. We are servants (doulē) participating in His work. We depend upon the Holy Spirit to guide and empower our efforts. Our responsibility is to serve faithfully, communicate biblical truth and plant seeds. God provides the increase.
 
 **Our Mission**
 
