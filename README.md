@@ -154,9 +154,9 @@ We seek to communicate God's love, the importance of repentance, the reality of 
 
 **6. Our Local Mission Field**
 
-International missionary work is valuable, but meaningful missionary work can also take place within our own communities. Due to family and medical considerations, international missionary work is not a practical option for us. My wife and I are called to do this Kingdom-building work right here in Southwest Ohio.
+International missionary work is valuable; at the same time, there is a great need for meaningful missionary within our own communities. Due to family and medical considerations, international missionary work is not a practical option for us. My wife and I are called to do this Kingdom-building work right here in in Southwest Ohio.
 
-Our geographical emphasis includes Milford, Miami Township, Goshen, Batavia and greater Clermont County. There are people just miles from our home who are experiencing hardship, isolation, spiritual uncertainty and a desperate need for biblical truth.
+Our geographical emphasis includes Milford, Miami Township, Goshen, Batavia and greater Clermont County. There are people just miles from our home who are experiencing hardship, isolation, spiritual uncertainty and a desperate need for both Jesus Christ and biblical truth.
 
 We encourage fellow believers to consider the importance of supporting local missionary work alongside international missions. There are opportunities to share the Gospel, demonstrate compassion and participate in Kingdom-building work right in our own backyard.
 
