@@ -173,7 +173,7 @@ We are already actively engaged in local evangelism. As part of our regular walk
 
 One encouraging example involved a woman for whom we had prayed on multiple occasions. She later shared a praise report concerning her son, whom we had also prayed for. She reported that he had been attending church, reading the Bible and praying more regularly. Encounters such as these reinforce the importance of consistent interactions and meaningful relationships.
 
-My previous outreach experience also includes visiting individuals experiencing homelessness who were temporarily housed at the Beechmont Hotel. We knocked on doors, prayed with people and connected them with freshly prepared meals.
+My previous outreach experience also includes visiting individuals experiencing homelessness who were temporarily housed at the Beechmont Motel. We knocked on doors, prayed with people and connected them with freshly prepared meals.
 
 We are currently communicating with local churches, community service organizations and authorities to explore additional opportunities for consistent Sunday outreach. Potential opportunities include:
 
