@@ -1,6 +1,8 @@
 
 **Plainclothes Ministries: Vision & Mission**
+
 <img src="./images/Plainclothes%20Ministries%20stamp%20logo.png" alt="Plainclothes Ministries — Acts 4:13" width="250">
+
 The vision, mission, identity, biblical foundations and community outreach objectives of Plainclothes Ministries.
 
 Ordinary people serving an extraordinary God.
